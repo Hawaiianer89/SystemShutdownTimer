@@ -97,6 +97,8 @@ Die erste Warnung lässt sich mit diesem VM-Argument ausblenden (Run Configurati
 - [ ] Enter-Taste startet den Timer.
 - [ ] Styles in eine CSS-Datei auslagern.
 - [ ] Anzeige Uhrzeit wann Gerät herunter fährt.
+- [ ] Fenster Transparent und nur Countdown anzeigen (falls nujr 1 Bildschrim).
+- [ ] neuer Button -> + 1 Minute
 
 ## Technik
 
